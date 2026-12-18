@@ -1,0 +1,11 @@
+services:
+  vision:
+    build: .
+    # Example: process a video file mounted at /data/input.mp4
+    # command: ["--source", "/data/input.mp4", "--model", "yolov8n.pt",
+    #           "--output", "/data/outputs/annotated.mp4",
+    #           "--csv", "/data/outputs/detections.csv"]
+    command: ["--help"]
+    volumes:
+      - ./data:/data
+      - ./outputs:/data/outputs

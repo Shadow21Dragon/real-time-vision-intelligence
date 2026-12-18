@@ -1,0 +1,10 @@
+# Default configuration — override on the CLI (CLI wins over this file).
+model: yolov8n.pt        # nano (fast) | yolov8s.pt (small) | yolov8m/l/x (accurate, slower)
+confidence: 0.25         # drop detections below this confidence
+iou_threshold: 0.45      # NMS IoU suppression threshold
+track_iou: 0.30          # min IoU between Kalman prediction and detection to associate
+max_age: 30              # frames a track may coast through occlusion before ending
+classes:                 # null = all COCO classes; uncomment to filter
+  # - person
+device: ""               # "" = auto (CUDA GPU if present, else CPU)
+output_dir: outputs
